@@ -38,13 +38,13 @@ export default function SetupScreen({ onStart }: SetupScreenProps) {
           <h2 id="mode-title">1. Choose your game mode</h2>
           <p>Select one of the two games. Each has its own questions and assessments.</p>
           <div className="quest-mode-grid">
-            <a data-testid="mode-general" href="?track=general" className={'quest-mode-option' + (track === 'general' ? ' active' : '')} aria-current={track === 'general' ? 'true' : undefined}>
+            <a data-testid="mode-general" href="?track=general&hubLang=en" className={'quest-mode-option' + (track === 'general' ? ' active' : '')} aria-current={track === 'general' ? 'true' : undefined}>
               <span className="quest-mode-label">MODE 1</span>
               <strong>General sustainability</strong>
               <span>Eco-design, operations, circularity, supply, governance and risk.</span>
               <span className="quest-mode-cta">{track === 'general' ? '✓ Selected' : 'Choose this mode →'}</span>
             </a>
-            <a data-testid="mode-climate" href="?track=climate" className={'quest-mode-option climate' + (track === 'climate' ? ' active' : '')} aria-current={track === 'climate' ? 'true' : undefined}>
+            <a data-testid="mode-climate" href="?track=climate&hubLang=en" className={'quest-mode-option climate' + (track === 'climate' ? ' active' : '')} aria-current={track === 'climate' ? 'true' : undefined}>
               <span className="quest-mode-label">MODE 2</span>
               <strong>Climate adaptation</strong>
               <span>Physical risks, product resilience, design, operations and extreme events.</span>
